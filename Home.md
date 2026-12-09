@@ -2,6 +2,8 @@ Welcome to the MyIA wiki!
 
 # Codex
 
+Install using curl.
+
 ```
 # Main agent
 /permissions
