@@ -17,9 +17,10 @@ Shift UP/DOWN
 ## Prompt tips
 
 ```
-Ask “Use apply_patch so I can see the red/green diff in Codex.” That’s the patch editor you just saw.
+Ask “Use apply_patch so I can see the red/green diff in Codex.”
 
-If you want to approve before the edit, say “Show me the exact red/green diff first, then wait for my approval before applying it.”
+If you want to approve before the edit, say 
+“Show me the exact red/green diff first, then wait for my approval before applying it.”
 ```
 
 # Herdr
