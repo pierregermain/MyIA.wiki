@@ -14,15 +14,11 @@ Shift UP/DOWN
 /reset
 ```
 
-## Prompt tips
+# Prompts 
+ - Use apply_patch when editing files.
 
-```
-Ask “Use apply_patch so I can see the red/green diff in Codex.”
-
-If you want to approve before the edit, say 
-“Show me the exact red/green diff first, then wait for my approval before applying it.”
-```
-
-# Herdr
+# Agents
+ - Launch a **Codex agent** using `codex exec` and ask it to independently perform the same review you are conducting.
+ - Launch a **Claude Code** agent using `claude -p` and ask it to independently perform the same review you are conducting.
 
 
