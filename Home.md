@@ -4,6 +4,10 @@ Welcome to the MyIA wiki!
 
 Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 
+## Herdr
+
+ - Primero se ejecuta desde la terminal. Luego puedes usar la version GUI. Para salir ATAJO + q. (Ctr + Space + q ó Ctr + B + q)
+
 ## Codex
 
 Install using curl.
