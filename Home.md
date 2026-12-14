@@ -9,8 +9,8 @@ Install using curl.
 /permissions > Approve for me
 /model 6.2 Sol High
 Shift UP/DOWN
+/usage > Redeem reset
 /status
-/usage
 /reset
 ```
 
