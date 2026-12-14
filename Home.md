@@ -6,7 +6,7 @@ Install using curl.
 
 ```
 # Main agent
-/permissions
+/permissions > Approve for me
 /model 6.2 Sol High
 Shift UP/DOWN
 /status
