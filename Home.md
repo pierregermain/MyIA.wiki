@@ -1,15 +1,15 @@
 Welcome to the MyIA wiki!
 
-# Terminator - Uso de menú contextual
+## Terminator - Uso de menú contextual
 
 Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 
-# Codex
+## Codex
 
 Install using curl.
 
 ```
-# Main agent
+### Main agent
 /permissions > Approve for me
 /model 6.2 Sol High
 Shift UP/DOWN
