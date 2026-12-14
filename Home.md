@@ -1,18 +1,8 @@
 Welcome to the MyIA wiki!
 
-# Codex
+# Terminator - Uso de menú contextual
 
-Install using curl.
-
-```
-# Main agent
-/permissions > Approve for me
-/model 6.2 Sol High
-Shift UP/DOWN
-/usage > Redeem reset
-/status
-/reset
-```
+Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 
 # Prompts 
  - Use apply_patch when editing files.
