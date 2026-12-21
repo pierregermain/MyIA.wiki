@@ -6,8 +6,9 @@ Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 
 ## Herdr
 
- - Primero se ejecuta desde la terminal. Luego puedes usar la version GUI. Para salir ATAJO + q. (Ctr + Space + q ó Ctr + B + q)
-
+ - Usar `herdr` desde la terminal, no la App.
+ - Para salir ATAJO + q. (donde ATAJO es Ctr+B o en mi caso es Ctr + Space).
+ - Hacer funcionar Seleccionar y copiar con Ctr+C y Ctr+Shift+V para pegar: Usar `copy_on_select = false` en los configs.
 
 ### Agents
 
