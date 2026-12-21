@@ -30,6 +30,8 @@ Shift UP/DOWN
 /reset
 ```
 
+Max 150k tokens!
+
 ### Codex Prompts 
  - Use apply_patch when editing files.
 
