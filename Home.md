@@ -13,7 +13,7 @@ Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 ### Agents
 
  - Launch a **Codex agent** in **herdr** using `codex exec` and ask it to independently perform the same review you are conducting.
- - Launch a **Claude Code** in **herdr** agent using `claude -p` and ask it to independently perform the same review you are conducting.
+ - Launch a **Claude Code agent** in **herdr** using `claude -p` and ask it to independently perform the same review you are conducting.
 
 
 ## Codex
