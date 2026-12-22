@@ -38,5 +38,6 @@ Max 150k tokens!
 # Skills
 
 https://github.com/mattpocock/skills/tree/main
+ - skills: `grill*`
 
 
