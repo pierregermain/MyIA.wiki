@@ -35,4 +35,8 @@ Max 150k tokens!
 ### Codex Prompts 
  - Use apply_patch when editing files.
 
+# Skills
+
+https://github.com/mattpocock/skills/tree/main
+
 
