@@ -7,7 +7,8 @@ Con Codex abierto, mantén pulsada Shift para que Terminator reciba los clics.
 ## Herdr
 
  - Usar `herdr` desde la terminal, no la App.
- - Para salir ATAJO + q. (donde ATAJO es Ctr+B o en mi caso es Ctr + Space).
+ - Ask an agent to change the PREFIX.
+ - Para PREFIX + q.
  - Hacer funcionar Seleccionar y copiar con Ctr+C y Ctr+Shift+V para pegar: Usar `copy_on_select = false` en los configs.
 
 ### Agents
